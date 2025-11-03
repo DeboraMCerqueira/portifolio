@@ -1,0 +1,146 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root { 
+    --cor-principal: black;
+    --cor-segundaria: white;
+    --cor-destaque: rgb(230, 43, 43);
+
+}
+
+.cabecalho {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 2% 0% 0% 15%;
+}
+
+nav {
+    display: flex;
+    gap: 20%;
+    padding: 24px 48px;
+    background-color: var(--cor-principal);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.menu_link {
+    text-decoration: none;
+    color: var(--cor-destaque);
+    font-family: "Montserrat";
+    font-size: 24px;
+    font-weight: 500;
+}
+
+
+
+
+body {
+   /* height: 100vh;*/ 
+    box-sizing: border-box;
+    background-color: var(--cor-principal);
+    color: var(--cor-segundaria);
+    
+}
+
+
+.titulo-destaque {
+    color: var(--cor-destaque)
+}
+
+
+.apresentacao {
+   padding: 8% 15%;
+    display: flex;
+    align-items: center;
+    justify-content:space-between ;
+}
+
+.apresentacao__conteudo {
+    width: 615px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+}
+
+.titulo-principal {
+    font-size: 36px;
+    font-family: "Krona One";
+}
+
+.paragrafo-1 {
+    font-size: 24px;
+    font-family: "Montserrat";
+
+}
+
+.subtitulo {
+    font-size: 24px;
+    font-family: "Krona One";
+    text-align: center;
+    font-weight: 400;
+}
+
+.link {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    
+    
+}
+
+.link1 {
+    background-color: var(--cor-destaque);
+    
+    width: 378px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 24px;
+    padding: 21.5px 0;
+    text-decoration: none;
+    color: var(--cor-principal);
+    font-family:"Montserrat" ;
+    border: 2px dotted var(--cor-principal);
+
+}
+
+
+   
+
+
+.link1:hover {
+    transform: scale(1.05);
+    background-color: rgb(146, 200, 236);
+    transition: all 0.3s ease-in-out;
+}
+
+.foto {
+    box-shadow: 1px 2px 3px rgba(86, 107, 223, 0.705);
+}
+
+.foto:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+footer {
+    text-align: center;
+    font-family: "Montserrat";
+    font-size: 24px;
+    padding: 24px;
+    background-color:var(--cor-principal);
+    color: var(--cor-segundaria);
+    font-weight: 400;
+
+}
+
+
+
+
